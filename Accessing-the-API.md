@@ -1,1 +1,0 @@
-To use the API you'll need to get a key ingame. You can do this by placing and constructing a new "WebAPI" block which will have a new random key in the private text.
