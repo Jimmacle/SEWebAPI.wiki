@@ -2,7 +2,9 @@
 Retrieves information about the grid with the given entity ID.
 
 Example:
-`{
+
+>
+{
   "Name": "Endeavor",
   "Position": {
     "X": 31.413028063258025,
@@ -29,4 +31,4 @@ Example:
       "Id": 90916524467376540
     },
   ]
-}`
+}
